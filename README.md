@@ -102,7 +102,7 @@ websites, customer support systems, and virtual assistants.
 
 ``` bash
 # Clone the repository
-git clone https://github.com/your-username/Dynamic-AI-Chatbot.git
+git clone https://github.com/NancyGupta-9536/Dynamic-AI-Chatbot.git
 
 # Navigate to project folder
 cd Dynamic-AI-Chatbot
